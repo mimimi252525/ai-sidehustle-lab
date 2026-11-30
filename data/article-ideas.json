@@ -87,7 +87,7 @@
     "intent": "AIに渡せる仕様や用途の整理方法を知りたい",
     "keyword": "AI 商品説明 商品情報 整理",
     "priority": 7,
-    "status": "pending",
+    "status": "drafted",
     "disclosure": "要確認",
     "outline": [
       "商品仕様を事実として整理する",
