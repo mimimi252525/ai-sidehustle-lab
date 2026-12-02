@@ -103,7 +103,7 @@
     "intent": "下書きから納品までの工程を見積もりたい",
     "keyword": "AI副業 作業時間 見積もり",
     "priority": 6,
-    "status": "pending",
+    "status": "drafted",
     "disclosure": "不要",
     "outline": [
       "工程を分けて一度計測する",
