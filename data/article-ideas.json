@@ -119,7 +119,7 @@
     "intent": "条件をそろえた比較表を作りたい",
     "keyword": "プロンプト 改善 比較 方法",
     "priority": 5,
-    "status": "pending",
+    "status": "drafted",
     "disclosure": "不要",
     "outline": [
       "評価項目と入力条件を決める",
