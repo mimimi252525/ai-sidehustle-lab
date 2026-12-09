@@ -151,7 +151,7 @@
     "intent": "ファイルと利用上の注意を整理して渡したい",
     "keyword": "AI制作物 納品 メモ",
     "priority": 3,
-    "status": "pending",
+    "status": "drafted",
     "disclosure": "要確認",
     "outline": [
       "納品ファイルと形式を一覧にする",
